@@ -1,2 +1,4 @@
 Development Team Started Git practice.
 All member completed repository setup.
+New members assigned for documentation.
+Code review process initiated.
